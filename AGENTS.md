@@ -8,8 +8,8 @@ Debug198x owns the `.debug198x` debug-info format: an NDJSON sidecar Asm198x wri
 
 ## Layout
 
-- [`debug198x/`](../debug198x/) — the format and its reference crate.
-- [`docs/`](../docs/) — the format specification.
+- [`debug198x/`](debug198x/) — the format and its reference crate.
+- [`docs/`](docs/) — the format specification.
 - `debug198x.github.io/` — the public site.
 - `.github/` — this repo: org profile, community-health files, and the three shared foundation documents.
 
