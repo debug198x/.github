@@ -4,7 +4,7 @@
 
 This folder is the org container for the **`debug198x` GitHub organisation**. It is not a Git repo; each child folder is an independent repo with its own remote. Commit inside the repo that owns the file.
 
-Debug198x owns the `.debug198x` debug-info format: an NDJSON sidecar Asm198x writes and Emu198x reads. See the umbrella context at [`../AGENTS.md`](../AGENTS.md) and the binding decision at [`../decisions/formats-graduate-to-their-own-projects.md`](../decisions/formats-graduate-to-their-own-projects.md).
+Debug198x owns the `.debug198x` debug-info format: an NDJSON sidecar Asm198x writes and Emu198x reads. See the umbrella's project context (private; not part of this repository) and the binding decision, the umbrella's decision *A format graduates out of the project that first needed it* (private).
 
 ## Layout
 
