@@ -17,6 +17,9 @@ dialects to get them, so the crate depends on `serde` and nothing else.
 - **[debug198x](https://github.com/debug198x/debug198x)** — the format and its
   reference crate.
 - **[docs](https://github.com/debug198x/docs)** — the format specification.
+- **[dap](https://github.com/debug198x/dap)** — a debug adapter, so an editor
+  such as VS Code can set breakpoints, step and read values in a program running
+  in Emu198x. The first version debugs 48K Spectrum programs.
 
 ## Part of the 198x family
 
